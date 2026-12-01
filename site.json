@@ -31,7 +31,9 @@
     "lava": "#2c1810",
     "plumeria": "#e8a0b0",
     "accentLight": "#a73447",
-    "accentDark": "#ec7380"
+    "accentDark": "#ec7380",
+    "accentFill": "#d45d6c",
+    "accentOn": "#0f1419"
   },
   "trends": [
     {
