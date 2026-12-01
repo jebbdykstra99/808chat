@@ -29,7 +29,9 @@
       "#3d7a86"
     ],
     "lava": "#2c1810",
-    "plumeria": "#e8a0b0"
+    "plumeria": "#e8a0b0",
+    "accentLight": "#a73447",
+    "accentDark": "#ec7380"
   },
   "trends": [
     {
