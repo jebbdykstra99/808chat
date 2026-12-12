@@ -1553,3 +1553,7 @@ body.legal-page {
 
 /* On-image license must not wrap mid-token (popechat credit format). */
 #page-thoughts .hx-credit .hx-lic { white-space: nowrap; }
+
+/* Brand tagline contrast (Minerva design review, Dec 11): #536471 light, #8b98a5 dark. */
+html[data-subx-shell] .brand-sub { color: #536471 !important; }
+html[data-subx-shell][data-theme="dark"] .brand-sub { color: #8b98a5 !important; }
