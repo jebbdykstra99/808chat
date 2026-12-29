@@ -18,7 +18,9 @@
     if (src.indexOf('wikimedia.org') === -1) return;
     for (var i = 0; i < MAP.length; i++) {
       if (src.indexOf(MAP[i].match) !== -1) {
-        img.setAttribute('src', MAP[i].src);
+        /* factory-featured.js removes post images whose src is not an absolute URL.
+           On https this is https://808chat.com/assets/posts/... */
+        img.setAttribute('src', root.location.origin + MAP[i].src);
         img.setAttribute('alt', MAP[i].alt);
         if (img.hasAttribute('srcset')) img.removeAttribute('srcset');
         return;
